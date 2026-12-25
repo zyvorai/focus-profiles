@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="Focus Profiles: one hotkey, your whole setup. A profile switcher for macOS.">
 
+<p align="center"><b>Switch from one context to another without dragging a single window.</b></p>
+
 [![Release](https://img.shields.io/github/v/release/zyvorai/focus-profiles?label=release&color=0071e3)](https://github.com/zyvorai/focus-profiles/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
@@ -28,15 +30,58 @@ The app works without a key. A 30-day trial key: **sales@zyvor.dev**.
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **One hotkey per profile** | Switches your setup. Or switch from the menu bar. |
-| **Window layout** | Each app's window as a fraction of the main display, with presets and capture of the frontmost window. |
-| **Terminals and tabs** | Terminal or iTerm2 windows in a folder running a command, and Safari or Chrome tabs. |
-| **VPN and kube context** | Through `scutil --nc` and `kubectl config use-context`. |
-| **Plain JSON profiles** | One file each, in `~/Library/Application Support/Focus Profiles/Profiles/`. |
-| **Dry run** | Shows what a switch would do and moves nothing. [Dry run](docs/DRY-RUN.md) |
-| **Graceful skips** | A step without its permission is skipped and reported; the rest still runs. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**One hotkey per profile**<br>
+Switches your setup. Or switch from the menu bar.
+
+</td>
+<td width="50%" valign="top">
+
+**Window layout**<br>
+Each app's window as a fraction of the main display, with presets and capture of the frontmost window.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Terminals and tabs**<br>
+Terminal or iTerm2 windows in a folder running a command, and Safari or Chrome tabs.
+
+</td>
+<td width="50%" valign="top">
+
+**VPN and kube context**<br>
+Through `scutil --nc` and `kubectl config use-context`.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Plain JSON profiles**<br>
+One file each, in `~/Library/Application Support/Focus Profiles/Profiles/`.
+
+</td>
+<td width="50%" valign="top">
+
+**Dry run**<br>
+Shows what a switch would do and moves nothing. [Dry run](docs/DRY-RUN.md)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**Graceful skips**<br>
+A step without its permission is skipped and reported; the rest still runs.
+
+</td>
+</tr>
+</table>
 
 ## Careful by default
 
