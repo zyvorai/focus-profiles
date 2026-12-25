@@ -58,12 +58,14 @@ Version 0.1.0 is a first release. Real window moves and the macOS permission pro
 | Licence | [Licensing](docs/LICENSING.md) |
 | Project | [Changelog](CHANGELOG.md) · [Security](SECURITY.md) |
 
-## Trial and licence
+## Licence
 
-- Focus Profiles is a paid app with a 30-day trial. **It never disables a feature**: without a key everything works and a status line says so.
-- **30-day trial key, or a paid licence: sales@zyvor.dev.** Price: INR 1,999 per Mac, one-time, incl. 18% GST in India and one year of updates (about US$20 excl. tax outside India). Teams of 5 or more Macs: INR 1,699 per Mac (about US$17 excl. tax), minimum 5 Macs (INR 8,495, about US$86), by invoice. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact sales@zyvor.dev. Buy: [zyvor.dev/buy](https://zyvor.dev/buy#focus-profiles) (30-day trial first).
-- Terms: [Zyvor Production Licence v2.0](LICENSE). See also [NOTICE](NOTICE) and [docs/LICENSING.md](docs/LICENSING.md).
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-## License
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
 
-**Free, with no order** ([Focus Profiles Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+The app runs without a key; for a 30-day trial key write to sales@zyvor.dev. No data is lost when it ends.
