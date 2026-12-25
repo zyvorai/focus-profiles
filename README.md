@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/focus-profiles-banner-dark.png">
-  <img src="docs/social/focus-profiles-banner-light.png" width="840" alt="Focus Profiles: one hotkey, your whole setup. A profile switcher for macOS.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Focus Profiles: one hotkey, your whole setup. A profile switcher for macOS.">
 
 [![Release](https://img.shields.io/github/v/release/zyvorai/focus-profiles?label=release&color=0071e3)](https://github.com/zyvorai/focus-profiles/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
