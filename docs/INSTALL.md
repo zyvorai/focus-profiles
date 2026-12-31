@@ -1,5 +1,7 @@
 # Install
 
+> Focus Profiles has moved. To install the current version, follow the [install guide in zyvorai/focus](https://github.com/zyvorai/focus/blob/main/docs/INSTALL.md). The steps below are for the earlier 0.1.0 release.
+
 ## Requirements
 
 - macOS 27 or later (the app's `LSMinimumSystemVersion` is 27.0)
